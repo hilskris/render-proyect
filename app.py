@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "API funcionando en Render"
+    return "Bienvenido a mi proyecto Flask desplegado en Render"
 
 if __name__ == "__main__":
     app.run()
